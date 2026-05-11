@@ -1,0 +1,16 @@
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\bin\Debug\Laba9-with6laba.exe.config
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\bin\Debug\Laba9-with6laba.exe
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\bin\Debug\Laba9-with6laba.pdb
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.csproj.AssemblyReference.cache
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\MainWindow.g.cs
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\App.g.cs
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba_MarkupCompile.cache
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba_MarkupCompile.lref
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\MainWindow.baml
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.g.resources
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9_with6laba.Properties.Resources.resources
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.csproj.GenerateResource.cache
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.csproj.CoreCompileInputs.cache
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.exe
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.pdb
+C:\Users\apale\source\repos\C#\Laba9-with6laba\Laba9-with6laba\obj\Debug\Laba9-with6laba.exe.config
